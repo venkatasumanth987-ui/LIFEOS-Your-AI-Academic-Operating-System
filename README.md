@@ -1,56 +1,137 @@
-# LifeOS — Your Personal AI Productivity OS
+# 🦾 LIFEOS — Your AI Academic Operating System
 
-A React + Vite + TypeScript prototype of LifeOS: an AI decision engine (not a to-do list) that turns scattered tasks into a ranked, explained, schedulable daily plan.
+**Not just another productivity app. Your intelligent companion for college life.**
 
-## Run it locally
+LIFEOS is an AI-powered student productivity platform designed to help students manage their academic life, organize learning, plan study sessions, track progress, and stay ahead of deadlines.
 
-**Prerequisites:** [Node.js](https://nodejs.org) version 18 or newer (includes npm). Check with:
+Our vision is to build a powerful AI system that understands a student's academic needs and helps them decide what to study, when to study, and how to improve.
+
+## 🚀 Live Demo
+
+**Try LIFEOS here:**
+
+👉 https://lifeos-murex-two.vercel.app/
+
+Explore the current working prototype directly in your browser.
+
+## 🎯 Our Vision
+
+Students struggle with scattered notes, assignments, deadlines, examinations, timetables, and study planning.
+
+LIFEOS aims to bring these academic activities together into one intelligent platform.
+
+Instead of simply managing tasks, LIFEOS aims to understand student progress, identify academic priorities, and provide intelligent study recommendations.
+
+## 🧠 Core Product Vision
+
+Our planned core systems include:
+
+- **Academic Brain** — Understand and organize college notes, PDFs, presentations, syllabi, and study materials.
+- **AI Study Planner** — Create personalized study schedules based on subjects, deadlines, and available time.
+- **Academic Command Center** — Manage assignments, examinations, practicals, projects, and college activities.
+- **Exam Preparation Engine** — Support revision, mock tests, important questions, and viva preparation.
+- **Progress Intelligence** — Understand learning progress and identify weak subjects and topics.
+- **Deadline & Risk Engine** — Identify upcoming academic pressure and intelligently adjust study plans.
+
+*These are the planned product capabilities, not a claim that every feature is already implemented.*
+
+## 💻 Current Prototype
+
+The current prototype includes:
+
+- Home Dashboard
+- Task Management
+- AI Planner
+- Focus Mode
+- Profile
+- Priority Engine
+- Daily Planning
+- Quick Add Parser
+- AI Copilot Chat
+
+The project is currently focused on developing and improving the core product experience.
+
+## 🛠️ Technology Stack
+
+- React
+- Vite
+- TypeScript
+- Tailwind CSS
+
+## ⚙️ Run Locally
+
+**Prerequisites:** Node.js 18 or newer and npm.
+
+Check installation:
+
 ```bash
 node -v
 npm -v
 ```
 
-**Steps:**
+**Installation:**
 
-1. Unzip the project and open a terminal in the `lifeos-app` folder.
-2. Install dependencies:
-   ```bash
-   npm install
-   ```
-3. Start the dev server:
-   ```bash
-   npm run dev
-   ```
-4. Open the URL shown in the terminal (usually **http://localhost:5173**) in your browser. It should open automatically.
-
-That's it — the app runs entirely in the browser with in-memory demo data, no backend or environment variables required.
-
-## Other commands
+1. Clone the repository.
+2. Open the project folder in your terminal.
+3. Install dependencies:
 
 ```bash
-npm run build     # production build → dist/
-npm run preview   # preview the production build locally
+npm install
 ```
 
-## Project structure
+4. Start the development server:
+
+```bash
+npm run dev
 ```
+
+5. Open the local URL shown in your terminal (usually `http://localhost:5173`).
+
+## 📦 Other Commands
+
+```bash
+npm run build
+npm run preview
+```
+
+## 📁 Project Structure
+
+```text
 lifeos-app/
-├── index.html              # HTML entry point
-├── package.json            # dependencies & scripts
-├── vite.config.ts          # Vite + React plugin config
-├── tsconfig.json           # TypeScript config (app)
-├── tsconfig.node.json      # TypeScript config (vite.config.ts)
-├── tailwind.config.js      # Tailwind content paths
-├── postcss.config.js       # Tailwind/Autoprefixer pipeline
+├── index.html
+├── package.json
+├── vite.config.ts
+├── tsconfig.json
+├── tsconfig.node.json
+├── tailwind.config.js
+├── postcss.config.js
 ├── public/
 │   └── favicon.svg
 └── src/
-    ├── main.tsx             # React root render
-    ├── App.tsx              # The entire LifeOS app (screens, AI logic, UI)
-    └── index.css            # Tailwind directives
+    ├── main.tsx
+    ├── App.tsx
+    └── index.css
 ```
 
-## Notes
-- `src/App.tsx` carries a `// @ts-nocheck` at the top. The component was written as fast-moving prototype JSX with no prop types; rather than retrofit types (which risks changing behavior), type-checking is disabled for this one file so `npm run dev` / `npm run build` never fail on it. Vite compiles TS/TSX via esbuild (transpile-only), so this has no effect on how the app runs.
-- All UI, colors, animations, screens (Home / Tasks / Planner / Focus / Profile), the priority engine, day planner, Quick Add parser, and copilot chat are unchanged from the version you approved — this is a straight lift into a standard Vite project, not a redesign.
-- The layout is mobile-first by design (a phone-width card centered on the page) — this is intentional per the original product spec, and it already works correctly on both desktop and mobile screens: on desktop it shows as a centered app card, and on mobile it fills the viewport width naturally.
+## 🚧 Development Status
+
+LIFEOS is currently an evolving prototype.
+
+Our immediate priority is building a powerful, useful product for students.
+
+We are focusing on product development, core functionality, AI capabilities, and solving real academic problems before considering monetization or mobile app launches.
+
+## 🌟 Our Philosophy
+
+**Build first. Solve real problems. Make it intelligent.**
+
+We don't want to build another ordinary To-Do application.
+
+We want to build an AI system that genuinely understands and simplifies student life.
+
+---
+
+# LIFEOS
+### Your Academic Life. One Intelligent System.
+
+**The future of student productivity starts here.** 🚀
