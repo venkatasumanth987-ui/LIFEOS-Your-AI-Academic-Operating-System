@@ -1,16 +1,11 @@
 # 🦾 LIFEOS — Your AI Academic Operating System
 
 ### From managing tasks to understanding the student.
+## 🌐 Live Demo
 
-<p align="center">
-  <b>An intelligent academic companion designed to simplify, organize, and transform student life.</b>
-</p>
+[![Live Demo](https://img.shields.io/badge/LIFEOS-Live_Demo-gold?style=for-the-badge&logo=googlechrome&logoColor=white)](https://lifeos-murex-two.vercel.app/)
 
-<p align="center">
-  <a href="https://lifeos-murex-two.vercel.app/"><b>🚀 Explore Live Demo</b></a>
-</p>
-
----
+**Live Website:** [Explore LIFEOS](https://lifeos-murex-two.vercel.app/)
 
 ## 🌟 What is LIFEOS?
 
